@@ -1,8 +1,8 @@
 {
   "date_utc": "2026-12-16",
-  "collected_at_utc": "2026-12-16T01:17:06.776107+00:00",
+  "collected_at_utc": "2026-12-16T16:01:32.325873+00:00",
   "source_count": 4,
-  "item_count": 100,
+  "item_count": 101,
   "failed_feeds": [],
   "freshness_rule": "recent means 0-7 days old",
   "items": [
@@ -18,7 +18,7 @@
       "relevance_to_sudan": "unclear",
       "classification_method": "keyword_rules",
       "freshness_status": "old",
-      "age_days": 8
+      "age_days": 9
     },
     {
       "id": "77e063397df1d05ccfd9e5e5d331fa30697e9bb8e11557114a5c69eea4f1712f",
@@ -32,7 +32,7 @@
       "relevance_to_sudan": "unclear",
       "classification_method": "keyword_rules",
       "freshness_status": "old",
-      "age_days": 23
+      "age_days": 24
     },
     {
       "id": "77bd55670a4bbba1155b7e88d9e2cc1493af12d9ec4934208067ee4543dbc4b5",
@@ -46,7 +46,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "old",
-      "age_days": 34
+      "age_days": 35
     },
     {
       "id": "01e0d15111ea62cf991e4841ded9770255d18d88ae853eb79f5de2b172926315",
@@ -60,7 +60,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "old",
-      "age_days": 34
+      "age_days": 35
     },
     {
       "id": "78fa4d08006b669dc413ff1e9667850c9b907d0670909799fcd807e9eec9f4d5",
@@ -102,7 +102,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "old",
-      "age_days": 49
+      "age_days": 50
     },
     {
       "id": "fa831f95a11489ff3fbcbcd6ebe6e441bac07615a16c6728804443fd58af4001",
@@ -130,7 +130,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "old",
-      "age_days": 53
+      "age_days": 54
     },
     {
       "id": "a0eb2965186242b66b4aa55737efb1c742b059c25ee7e4c34089d3fa063e6290",
@@ -144,7 +144,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "old",
-      "age_days": 53
+      "age_days": 54
     },
     {
       "id": "048e65d89395393aea2a81ea70a2ac0e43128744479b928218a98185b026b232",
@@ -186,7 +186,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "old",
-      "age_days": 66
+      "age_days": 67
     },
     {
       "id": "3c7f54b8b3b43e60da20975e19a255efa8563553f4f8871d7f7dc0e8cfeeddec",
@@ -200,7 +200,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "old",
-      "age_days": 98
+      "age_days": 99
     },
     {
       "id": "b1056b390bd72b4cbf67a4fd1c208854f0f895523e25b9ae73dad5ba0d935e30",
@@ -214,7 +214,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "old",
-      "age_days": 104
+      "age_days": 105
     },
     {
       "id": "7156b362bfedec0335de241d1f2acf1da814c55e081bbe5afe4c1b1bda65bd76",
@@ -228,7 +228,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "old",
-      "age_days": 109
+      "age_days": 110
     },
     {
       "id": "b936e0cee92d6932c202f896ff01fd35446b98bb714f9435c11505f296129a2e",
@@ -242,7 +242,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "old",
-      "age_days": 112
+      "age_days": 113
     },
     {
       "id": "420e8525bbe6765e812b65f259841b6aca884b3a6ffc49ac0c39b38073af1991",
@@ -256,7 +256,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "old",
-      "age_days": 115
+      "age_days": 116
     },
     {
       "id": "c92f76e88e463eef4ab4849b450504a49b43a001433622192da632158706509f",
@@ -270,7 +270,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "old",
-      "age_days": 116
+      "age_days": 117
     },
     {
       "id": "67c7bf9cbc10c4aebadfe5784aa5787e347157f0dec3c059724dc02350768e6c",
@@ -284,7 +284,7 @@
       "relevance_to_sudan": "unclear",
       "classification_method": "keyword_rules",
       "freshness_status": "old",
-      "age_days": 123
+      "age_days": 124
     },
     {
       "id": "48a9109565d37936ce0d53b2208f5813fba0b0f833fac6e9350b9497c3a09147",
@@ -312,7 +312,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "old",
-      "age_days": 134
+      "age_days": 135
     },
     {
       "id": "898bcfba46a31b1761c710e25934d44fd34bd8110eb9278cd66d6d64ecd9c594",
@@ -340,7 +340,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "old",
-      "age_days": 139
+      "age_days": 140
     },
     {
       "id": "8b325f532176f8cd7eb798af3352114793ba659892a890c02935f8ae53358748",
@@ -354,7 +354,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "recent",
-      "age_days": 0
+      "age_days": 1
     },
     {
       "id": "5487c1e32e23b0274ec052f4653a9bda1a61c53c4761437262410fb0ef07d315",
@@ -368,7 +368,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "recent",
-      "age_days": 0
+      "age_days": 1
     },
     {
       "id": "a1cce90c078157a8c9ff399ad3e5148809951acab141422586a641c416d896d8",
@@ -382,7 +382,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "recent",
-      "age_days": 0
+      "age_days": 1
     },
     {
       "id": "624c84622be270849fbe78ed55c21120b31737b3cda60f793f5b0e7ec214261c",
@@ -396,7 +396,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "recent",
-      "age_days": 1
+      "age_days": 2
     },
     {
       "id": "d1e78b98106dc79aee695d18a89574d642fa21394a408e5db76e164d0305e3c9",
@@ -410,7 +410,7 @@
       "relevance_to_sudan": "unclear",
       "classification_method": "keyword_rules",
       "freshness_status": "recent",
-      "age_days": 1
+      "age_days": 2
     },
     {
       "id": "f2cdfb92bd31f9bdb49d67bfc0f8c60e3233bedb3877ce51457271ba212a2ff7",
@@ -424,7 +424,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "recent",
-      "age_days": 1
+      "age_days": 2
     },
     {
       "id": "4bcbe9fcecf028d73ac6c83cdfa139bfc600ab023a43e1b9e1a338127962845d",
@@ -438,7 +438,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "recent",
-      "age_days": 1
+      "age_days": 2
     },
     {
       "id": "94508dba841f894e605c457bca7a75b32bdf8a52114eec523092977df93c5786",
@@ -452,7 +452,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "recent",
-      "age_days": 2
+      "age_days": 3
     },
     {
       "id": "e25c791d1c04eb783b4b8952625c0d145accc0785692a9acc7bfbdb7a0f6145c",
@@ -466,7 +466,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "recent",
-      "age_days": 2
+      "age_days": 3
     },
     {
       "id": "cb04afbea34176cf1d4b7082656fcd0467312fe844a6604d86d82410b0661652",
@@ -480,7 +480,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "recent",
-      "age_days": 4
+      "age_days": 5
     },
     {
       "id": "8bde7e84c6be4cdfb1c7fe72bf9af3b4f9f0ede32c82a5647c03e0079ff00f2f",
@@ -494,7 +494,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "recent",
-      "age_days": 5
+      "age_days": 6
     },
     {
       "id": "7412f68a64442bff63842668198bc10699ba2548ae3847aad7db45a88d9b40ae",
@@ -508,7 +508,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "recent",
-      "age_days": 5
+      "age_days": 6
     },
     {
       "id": "4a2b980ef3d8724614e33b116c0f0229ce06d34b726089f042a4bacd6b47d6cd",
@@ -550,7 +550,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "old",
-      "age_days": 95
+      "age_days": 96
     },
     {
       "id": "bddb61765018eb7bba04b510fb40a53c898fb194f722dfca7cc9047b4d37b117",
@@ -578,7 +578,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "old",
-      "age_days": 292
+      "age_days": 293
     },
     {
       "id": "3d9948d29e01d1374466a21efe13399eb9495d1817721f4bcb8a10afb035b85c",
@@ -592,7 +592,7 @@
       "relevance_to_sudan": "unclear",
       "classification_method": "keyword_rules",
       "freshness_status": "old",
-      "age_days": 297
+      "age_days": 298
     },
     {
       "id": "7afbb89d01588bcbabf4dabad2cbe12ac56018a8900b10ed2d1c7d39a5038ec2",
@@ -620,7 +620,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "old",
-      "age_days": 300
+      "age_days": 301
     },
     {
       "id": "35cb6f0aef02f385f40823b0293d767c4eb93c71975e20b16ef28812a75c51ce",
@@ -634,7 +634,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "old",
-      "age_days": 300
+      "age_days": 301
     },
     {
       "id": "793947f5e2120eff08fdbaac032326a811912eef7a17be926ef3f1a7a4467c6f",
@@ -648,7 +648,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "old",
-      "age_days": 308
+      "age_days": 309
     },
     {
       "id": "4cbfa870aa65d01d3d75251fad40d023b4c57af2e96f724aba17c7c422d6cdcb",
@@ -662,7 +662,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "old",
-      "age_days": 313
+      "age_days": 314
     },
     {
       "id": "1b4f41296b61fca31ef2ad4cb58367535d6e17551f02a28b3f5b15a11dd37599",
@@ -676,7 +676,7 @@
       "relevance_to_sudan": "unclear",
       "classification_method": "keyword_rules",
       "freshness_status": "old",
-      "age_days": 316
+      "age_days": 317
     },
     {
       "id": "d7502a10a329a3d975e937d588f863171cf1bc332f52859bf9fa592456632b41",
@@ -704,7 +704,7 @@
       "relevance_to_sudan": "unclear",
       "classification_method": "keyword_rules",
       "freshness_status": "old",
-      "age_days": 326
+      "age_days": 327
     },
     {
       "id": "45d96cec898288a6419885ad79e7a5914c2701de85a9289cf961436009efce0d",
@@ -746,7 +746,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "old",
-      "age_days": 349
+      "age_days": 350
     },
     {
       "id": "3f2d5404f8e64bd42bb07f1e023aedba4328289f014eb00196c87db0e0cfde61",
@@ -760,7 +760,7 @@
       "relevance_to_sudan": "unclear",
       "classification_method": "keyword_rules",
       "freshness_status": "old",
-      "age_days": 351
+      "age_days": 352
     },
     {
       "id": "4cf33b80bf60634c1e47b5d23768abb0020d4ecc051c6b7d933df9c53f3adf41",
@@ -774,7 +774,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "old",
-      "age_days": 354
+      "age_days": 355
     },
     {
       "id": "2ae7560860b269d64caee0759e7da507317861b3b64b269c6393fe9c71fdc1f1",
@@ -788,7 +788,7 @@
       "relevance_to_sudan": "unclear",
       "classification_method": "keyword_rules",
       "freshness_status": "old",
-      "age_days": 367
+      "age_days": 368
     },
     {
       "id": "9f9bc1b415bfe596221f30929f82bf87d0aed1f3696c72983bfb43876bbd85c8",
@@ -830,7 +830,7 @@
       "relevance_to_sudan": "unclear",
       "classification_method": "keyword_rules",
       "freshness_status": "old",
-      "age_days": 370
+      "age_days": 371
     },
     {
       "id": "49695777e730215924635e20b5f5491234d787130eb5d067d35ce209016f10f9",
@@ -844,7 +844,7 @@
       "relevance_to_sudan": "unclear",
       "classification_method": "keyword_rules",
       "freshness_status": "old",
-      "age_days": 372
+      "age_days": 373
     },
     {
       "id": "09c09da9c21af4e0f5339e27e16a21ac0f057d9b432c6183d9757064fb074a01",
@@ -858,7 +858,7 @@
       "relevance_to_sudan": "unclear",
       "classification_method": "keyword_rules",
       "freshness_status": "recent",
-      "age_days": 2
+      "age_days": 3
     },
     {
       "id": "7fe7f3eac8821c9a588bc3b672080efc66d5861a2e0eb2ff4913c4b665800c63",
@@ -872,7 +872,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "recent",
-      "age_days": 2
+      "age_days": 3
     },
     {
       "id": "6113422a4d7a6cca29d6ccd1202017c9cdea938a23fef2a7ff7d7bda49e41cdd",
@@ -886,7 +886,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "recent",
-      "age_days": 2
+      "age_days": 3
     },
     {
       "id": "ea4904f7f3bc826275d7a04ebe0183375971becfa3f76bb4307bbadeca6bb349",
@@ -900,7 +900,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "recent",
-      "age_days": 2
+      "age_days": 3
     },
     {
       "id": "08632350ede779284705f9dd0d34b5e2e4fc6227568c7827d5122074192e1c83",
@@ -914,7 +914,7 @@
       "relevance_to_sudan": "indirect",
       "classification_method": "keyword_rules",
       "freshness_status": "recent",
-      "age_days": 2
+      "age_days": 3
     },
     {
       "id": "eab78db94be1d5cdb7bf1f54ee8f78693349755d3d48130f9b52721e2ba13489",
@@ -928,7 +928,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "recent",
-      "age_days": 2
+      "age_days": 3
     },
     {
       "id": "ac3b021878f69947e5375f4db386fc614a0cd2bb931921a2021a1264a4e5c31c",
@@ -942,7 +942,7 @@
       "relevance_to_sudan": "unclear",
       "classification_method": "keyword_rules",
       "freshness_status": "recent",
-      "age_days": 2
+      "age_days": 3
     },
     {
       "id": "d62415e7c28dd47f7c831905db1010fe0e01cb3c52ffdbdd6382c09b743ee531",
@@ -956,7 +956,7 @@
       "relevance_to_sudan": "unclear",
       "classification_method": "keyword_rules",
       "freshness_status": "recent",
-      "age_days": 2
+      "age_days": 3
     },
     {
       "id": "11f42e047da2cb8bd669c9a873a53dff8b29c5ecbaa71a68fc59b38af7b4eb71",
@@ -970,7 +970,7 @@
       "relevance_to_sudan": "unclear",
       "classification_method": "keyword_rules",
       "freshness_status": "recent",
-      "age_days": 2
+      "age_days": 3
     },
     {
       "id": "840b19b5f6a94971a6f1b5db93441b18d548eafc7dab6555a4582248b99c2b05",
@@ -984,7 +984,7 @@
       "relevance_to_sudan": "unclear",
       "classification_method": "keyword_rules",
       "freshness_status": "recent",
-      "age_days": 2
+      "age_days": 3
     },
     {
       "id": "8c04e8124959c9f1f9956268d6aab7613402d1de52e385b4855be589d620f85b",
@@ -998,7 +998,7 @@
       "relevance_to_sudan": "unclear",
       "classification_method": "keyword_rules",
       "freshness_status": "recent",
-      "age_days": 2
+      "age_days": 3
     },
     {
       "id": "08c087b206eb65b392287564b6247d44ed4775cceafda2606863d22922002ffe",
@@ -1012,7 +1012,7 @@
       "relevance_to_sudan": "unclear",
       "classification_method": "keyword_rules",
       "freshness_status": "recent",
-      "age_days": 2
+      "age_days": 3
     },
     {
       "id": "46a9e8fb040e354170431f82e92e75f10d56deea5c6fa542fba7940ae24c2b1a",
@@ -1026,7 +1026,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "recent",
-      "age_days": 2
+      "age_days": 3
     },
     {
       "id": "d6ef3109d30692fe510b35e7758e68f97365521a4730c6f93a30aeef97dbe761",
@@ -1040,7 +1040,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "recent",
-      "age_days": 2
+      "age_days": 3
     },
     {
       "id": "5c676519c3b3b0e25e88069cf077e8780111fde2c3facbceb6c730e3e417da36",
@@ -1054,7 +1054,7 @@
       "relevance_to_sudan": "unclear",
       "classification_method": "keyword_rules",
       "freshness_status": "recent",
-      "age_days": 2
+      "age_days": 3
     },
     {
       "id": "f61ea256a946afafbb7abd888ad375ffadbd71689c4dbf8574cd3dd4f5796d73",
@@ -1068,7 +1068,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "recent",
-      "age_days": 2
+      "age_days": 3
     },
     {
       "id": "ef39bf0da6885540437f2cbff7408d522ec1bde082753f859979e8612df7c622",
@@ -1082,7 +1082,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "recent",
-      "age_days": 2
+      "age_days": 3
     },
     {
       "id": "3b09a2439a145336b74784fd342795a7b115594ea282e3e7c36e43be6a3cab80",
@@ -1096,7 +1096,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "recent",
-      "age_days": 2
+      "age_days": 3
     },
     {
       "id": "83e60b7776a7b61651bbdb299bf0c7fe2a4f55eed7cbacab6fa39c77dbcfb6e6",
@@ -1110,7 +1110,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "recent",
-      "age_days": 2
+      "age_days": 3
     },
     {
       "id": "daae62e9ed2930841e3b92f7aa5cce7bb417dc4749feb0f0b1cdbdc370ee837b",
@@ -1152,7 +1152,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "recent",
-      "age_days": 3
+      "age_days": 4
     },
     {
       "id": "507e4821ac04671e1fd1a227b59be98db9cadcb69df910eabfb2d117ea51a49b",
@@ -1166,7 +1166,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "recent",
-      "age_days": 3
+      "age_days": 4
     },
     {
       "id": "8ee73a6db22d6b016c32b61ad332b123306b1ae27b3bda47cb7e72bf4cb1b415",
@@ -1180,7 +1180,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "recent",
-      "age_days": 3
+      "age_days": 4
     },
     {
       "id": "77c3fe618ad146c3066f64fb0b84854615d2e0c688f55d67e3b33fc049511d9c",
@@ -1194,7 +1194,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "recent",
-      "age_days": 3
+      "age_days": 4
     },
     {
       "id": "8b657516de3afd56d37915f71278c634317336f78afd452c215dc6acaf101f1e",
@@ -1208,7 +1208,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "recent",
-      "age_days": 3
+      "age_days": 4
     },
     {
       "id": "3188af45b69bf94f02c52dd52171991b67df11d0804e88ec42818ec0492064a3",
@@ -1222,7 +1222,7 @@
       "relevance_to_sudan": "unclear",
       "classification_method": "keyword_rules",
       "freshness_status": "recent",
-      "age_days": 3
+      "age_days": 4
     },
     {
       "id": "8f8cc259c08ca57b03190739ffd4cfcaa3ae40b7bd0ae92bef97cbfc3c53ac14",
@@ -1236,7 +1236,7 @@
       "relevance_to_sudan": "unclear",
       "classification_method": "keyword_rules",
       "freshness_status": "recent",
-      "age_days": 3
+      "age_days": 4
     },
     {
       "id": "5b9e2eecf0a866762e9a12be9c47a22e51c696535a7fb4bea856e769973f024d",
@@ -1250,7 +1250,7 @@
       "relevance_to_sudan": "unclear",
       "classification_method": "keyword_rules",
       "freshness_status": "recent",
-      "age_days": 3
+      "age_days": 4
     },
     {
       "id": "1dea756fc8937bdd8ffb8936d1dacf0d31108f3fc9189f6174790a3e0dd0663b",
@@ -1264,7 +1264,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "recent",
-      "age_days": 3
+      "age_days": 4
     },
     {
       "id": "63a7453d9b84d38063812be80be40a2f0a353b414e85c90b13000b114064aa6d",
@@ -1278,7 +1278,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "recent",
-      "age_days": 3
+      "age_days": 4
     },
     {
       "id": "10d0668dc64cf7d13c91a61a2cc8031f3ffa7bf1d7afb56991b6e4c9f7d59978",
@@ -1292,7 +1292,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "recent",
-      "age_days": 3
+      "age_days": 4
     },
     {
       "id": "1b8e4b970756129fd588e084ed015e38591fa53ada55d61621b9b8cc9e74aa55",
@@ -1306,7 +1306,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "recent",
-      "age_days": 3
+      "age_days": 4
     },
     {
       "id": "dfae9f48e28c851dbe48b81e8d338e10b2565edcbc858055b0e01a0ebe10bf6a",
@@ -1320,7 +1320,7 @@
       "relevance_to_sudan": "unclear",
       "classification_method": "keyword_rules",
       "freshness_status": "recent",
-      "age_days": 3
+      "age_days": 4
     },
     {
       "id": "b417f855f481d519919d3a86480b74faecc3429b357324321b3ae424e13632ed",
@@ -1334,7 +1334,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "recent",
-      "age_days": 3
+      "age_days": 4
     },
     {
       "id": "8be786d421d9a5d4c67336163d4919ccd2da18e24fc4f006a38c1514fea68c92",
@@ -1348,7 +1348,7 @@
       "relevance_to_sudan": "unclear",
       "classification_method": "keyword_rules",
       "freshness_status": "recent",
-      "age_days": 3
+      "age_days": 4
     },
     {
       "id": "a90919d30e2bd8f7cd96b7e304258707458fa5193fd7ee5a72277c2bc965cab9",
@@ -1362,7 +1362,7 @@
       "relevance_to_sudan": "unclear",
       "classification_method": "keyword_rules",
       "freshness_status": "recent",
-      "age_days": 3
+      "age_days": 4
     },
     {
       "id": "5a9abbf3f3fab8b5534dad63c0a25c80001ad3ede5f717504df48f68b0535174",
@@ -1376,7 +1376,7 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "recent",
-      "age_days": 3
+      "age_days": 4
     },
     {
       "id": "aca7e22f6ff22fede15d1e6d948d1464e49dcdb5fba967a587b97d32e6df0224",
@@ -1390,7 +1390,7 @@
       "relevance_to_sudan": "unclear",
       "classification_method": "keyword_rules",
       "freshness_status": "recent",
-      "age_days": 3
+      "age_days": 4
     },
     {
       "id": "5f5318f62fe1c6850dfacfdc3ff4f7b0e726b353d004aa28fac347bd4afb1fcf",
@@ -1404,7 +1404,21 @@
       "relevance_to_sudan": "direct",
       "classification_method": "keyword_rules",
       "freshness_status": "recent",
-      "age_days": 3
+      "age_days": 4
+    },
+    {
+      "id": "3e654c8a45607e3d90e3537ed1f0277b88447f777dedef393a37085738cedbd3",
+      "title": "Between Staunching the Bloodshed and Safeguarding Legitimacy: Lessons from the World’s Peace Processes",
+      "url": "https://www.altaghyeer.info/en/2026/12/16/between-staunching-the-bloodshed-and-safeguarding-legitimacy-lessons-from-the-worlds-peace-processes/",
+      "published_at": "2026-12-16T14:09:38+00:00",
+      "summary": "Between Staunching the Bloodshed and Safeguarding Legitimacy: Lessons from the World’s Peace Processes Nahid M. Elhassan A Question Larger Than a Statement: The experience of nations that have emerged from war teaches us that bloodshed is halted at the negotiating table, while legitimacy is bestowed by the will of the people. When those two …",
+      "source_feed": "https://www.altaghyeer.info/en/feed",
+      "verification_status": "unverified",
+      "content_type": "uncertain",
+      "relevance_to_sudan": "unclear",
+      "classification_method": "keyword_rules",
+      "freshness_status": "recent",
+      "age_days": 0
     }
   ],
   "notes": "Items are unverified claims or publications, not confirmed facts. Freshness describes publication age, not accuracy or importance. Repeated publication does not independently verify a claim."
